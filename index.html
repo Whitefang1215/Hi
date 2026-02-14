@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>I Love You</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+
+    <h1>💖 I Love You, <span class="name">Lablab</span> 💖</h1>
+
+    <div class="photos">
+      <img src="photo1.jpg" alt="Her photo 1">
+      <img src="photo2.jpg" alt="Her photo 2">
+    </div>
+
+    <p>
+      Wala akong magawa, nabobored ako.<br>
+      Kaya naisip kong, magpakasweet nalang<br>
+      Wahahaha
+    </p>
+
+    <p class="signature">
+      Forever yours,<br>
+      ❤️
+    </p>
+
+    <button onclick="showLove()">Click Me 💌</button>
+    <p id="message"></p>
+  </div>
+
+  <script>
+    function showLove() {
+      document.getElementById("message").innerText =
+        "I love you more every single day 💕";
+    }
+  </script>
+  
+  <script>
+  function createHeart() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "❤️";
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (3 + Math.random() * 3) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+      heart.remove();
+    }, 6000);
+  }
+
+  setInterval(createHeart, 400);
+</script>
+
+  
+</body>
+</html>
